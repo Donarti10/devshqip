@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <url>
+    <loc>https://devshqip.de/</loc>
+    <lastmod>2025-06-23</lastmod>
+    <priority>1.00</priority>
+  </url>
+
+  <url>
+    <loc>https://devshqip.de/website</loc>
+    <lastmod>2025-06-23</lastmod>
+    <priority>0.90</priority>
+  </url>
+
+  <url>
+    <loc>https://devshqip.de/multipage</loc>
+    <lastmod>2025-06-23</lastmod>
+    <priority>0.90</priority>
+  </url>
+
+  <url>
+    <loc>https://devshqip.de/social-design</loc>
+    <lastmod>2025-06-23</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://devshqip.de/storiesreels</loc>
+    <lastmod>2025-06-23</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://devshqip.de/googlebusiness</loc>
+    <lastmod>2025-06-23</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://devshqip.de/seo</loc>
+    <lastmod>2025-06-23</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://devshqip.de/impressum</loc>
+    <lastmod>2025-06-23</lastmod>
+    <priority>0.60</priority>
+  </url>
+
+  <url>
+    <loc>https://devshqip.de/datenschutz</loc>
+    <lastmod>2025-06-23</lastmod>
+    <priority>0.60</priority>
+  </url>
+
+  <url>
+    <loc>https://devshqip.de/logo</loc>
+    <lastmod>2025-06-23</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://devshqip.de/domain-email</loc>
+    <lastmod>2025-06-23</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+</urlset>
